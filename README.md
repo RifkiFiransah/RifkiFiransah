@@ -34,11 +34,13 @@ const rifki = {
 };
 ```
 
-- Based in **West Java, Indonesia**
-- **Full Stack & Mobile Developer** building end-to-end applications from backend APIs to web and mobile interfaces
-- Exploring **DevOps, containerization, and automated deployment workflows**
-- Passionate about clean architecture, TypeScript safety, and solving real-world engineering problems
-- Open to collaborating on **open-source projects**
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rifkifiransah/rifkifiransah/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rifkifiransah/rifkifiransah/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/rifkifiransah/rifkifiransah/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</div>
 
 ---
 
