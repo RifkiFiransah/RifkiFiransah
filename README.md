@@ -33,15 +33,6 @@ const rifki = {
   openTo: "Open Source Collaboration & Exciting Tech Projects"
 };
 ```
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rifkifiransah/rifkifiransah/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rifkifiransah/rifkifiransah/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/rifkifiransah/rifkifiransah/output/github-contribution-grid-snake-dark.svg" />
-  </picture>
-</div>
-
 ---
 
 ## 🛠️ Tech Stack
@@ -119,6 +110,14 @@ const rifki = {
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://fb.com/rifkifiransah)
 [![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rifkifiransah@gmail.com)
 
+</div>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rifkifiransah/rifkifiransah/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rifkifiransah/rifkifiransah/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/rifkifiransah/rifkifiransah/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
 </div>
 
 <!-- Footer Wave -->
