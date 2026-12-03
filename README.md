@@ -1,6 +1,6 @@
 <!-- Header Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:36BCF7,100:bf91f3&height=210&section=header&text=Rifki%20Firansah&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Web%20%26%20Mobile%20Developer%20%7C%20DevOps%20Enthusiast&descAlignY=58&descSize=17" width="100%" alt="Rifki Firansah Header" />
+  <img src="./assets/header.svg" width="100%" alt="Rifki Firansah Header" />
 </div>
 
 <!-- Dynamic Typing Intro -->
@@ -89,8 +89,8 @@ const rifki = {
 
 <div align="center">
   <a href="https://github.com/rifkifiransah">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=rifkifiransah&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Rifki's GitHub Stats" />
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rifkifiransah&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Languages" />
+    <img height="180em" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="Rifki's GitHub Stats" />
+    <img height="180em" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Top Languages" />
   </a>
 </div>
 
@@ -102,7 +102,7 @@ const rifki = {
 
 <div align="center">
   <a href="https://github.com/rifkifiransah">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=rifkifiransah&theme=tokyo-night&hide_border=true&area=true" width="95%" alt="Contribution Activity Graph" />
+    <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="95%" alt="Contribution Activity Graph" />
   </a>
 </div>
 
