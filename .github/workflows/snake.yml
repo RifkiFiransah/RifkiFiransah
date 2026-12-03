@@ -1,10 +1,8 @@
-name: Generate Contribution Snake
+name: Generate Profile Animations
 
 on:
   schedule:
-    # Berjalan otomatis setiap hari pukul 00:00 UTC (07:00 WIB)
     - cron: "0 0 * * *"
-  # Memungkinkan dijalankan manual lewat tab Actions
   workflow_dispatch:
   push:
     branches:
@@ -27,7 +25,19 @@ jobs:
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
-      - name: Push Snake SVG to output branch
+      - name: Generate 3D Isometric Contribution Graph
+        uses: yoshi389111/github-profile-3d-contrib@latest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: rifkifiransah
+
+      - name: Move 3D SVG files to dist
+        run: |
+          mkdir -p dist/3d
+          cp profile-3d-contrib/profile-night-rainbow.svg dist/3d/dark.svg
+          cp profile-3d-contrib/profile-green-animate.svg dist/3d/light.svg
+
+      - name: Deploy all animations to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
