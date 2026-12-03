@@ -1,4 +1,4 @@
-name: Generate Profile Animations
+name: Update GitHub Stats & Snake
 
 on:
   schedule:
@@ -12,12 +12,23 @@ permissions:
   contents: write
 
 jobs:
-  generate:
+  update-cards:
     runs-on: ubuntu-latest
     timeout-minutes: 10
 
     steps:
-      - name: Generate GitHub Contributions Snake (Light & Dark)
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate Stats, Top Languages & Activity Graph
+        uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: rifkifiransah
+          THEME: tokyonight
+
+      - name: Generate Contribution Snake
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: rifkifiransah
@@ -25,19 +36,7 @@ jobs:
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
-      - name: Generate 3D Isometric Contribution Graph
-        uses: yoshi389111/github-profile-3d-contrib@latest
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          USERNAME: rifkifiransah
-
-      - name: Move 3D SVG files to dist
-        run: |
-          mkdir -p dist/3d
-          cp profile-3d-contrib/profile-night-rainbow.svg dist/3d/dark.svg
-          cp profile-3d-contrib/profile-green-animate.svg dist/3d/light.svg
-
-      - name: Deploy all animations to output branch
+      - name: Push Snake SVG to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
