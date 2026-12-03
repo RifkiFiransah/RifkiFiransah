@@ -91,11 +91,11 @@ const rifki = {
   </a>
 </div>
 
-<div align="center">
+<!-- <div align="center">
   <a href="https://github.com/rifkifiransah">
     <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="95%" alt="Contribution Activity Graph" />
   </a>
-</div>
+</div> -->
 
 ---
 
